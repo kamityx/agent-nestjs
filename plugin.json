@@ -1,0 +1,5 @@
+{
+  "name": "agent-nestjs-plugin",
+  "version": "1.0.0",
+  "description": "Plugin para auxiliar no desenvolvimento de projetos NestJS"
+}
